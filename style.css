@@ -20,7 +20,7 @@
         }
 
         .logo {
-            background-image: url("a.logo.png");
+            background-image: url("/image/a.logo.png");
             background-size: cover;
             height: 50px;
             width: 100%;
@@ -141,7 +141,7 @@
         /* hero section */
 
         .hero {
-            background-image: url("619geyiQI5L._SX3000_.jpg");
+            background-image: url("/image/619geyiQI5L._SX3000_.jpg");
             height: 370px;
             background-size: cover;
             display: flex;
@@ -217,9 +217,8 @@
     text-decoration: underline;
 }
 
-        /* .box {
-            height: 400px;
-            /* border: 2px solid black; */
+         .box {
+            
             width: 23%;
             background-color: white;
             padding: 20px 0px 15px;
